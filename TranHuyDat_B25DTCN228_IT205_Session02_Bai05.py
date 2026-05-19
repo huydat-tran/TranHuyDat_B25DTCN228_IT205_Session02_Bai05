@@ -48,7 +48,7 @@ else:
     fee = BASE_FEE
 
 print("--------------------------------")
-print("📄 PHIẾU KHÁM BỆNH ĐIỆN TỬ")
+print("PHIẾU KHÁM BỆNH ĐIỆN TỬ")
 print("--------------------------------")
 
 print(f"Họ và tên: {patient_name}")
@@ -59,7 +59,7 @@ print(f"Phân luồng: {triage_level}")
 print(f"Viện phí tạm ứng: {fee} VNĐ")
 
 print("--------------------------------") 
-print("🧾 SYSTEM LOG (TYPE CHECK)")
+print("SYSTEM LOG (TYPE CHECK)")
 print("--------------------------------")
 
 print(f"patient_name: {type(patient_name)}")
